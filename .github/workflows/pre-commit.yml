@@ -1,6 +1,6 @@
 name: Pre-commit
 
-on: [push, pull_request]
+on: push
 
 jobs:
   run:
@@ -8,7 +8,7 @@ jobs:
     strategy:
       fail-fast: True
       matrix:
-        os: [ubuntu-latest]
+        os: [ubuntu-24.04]
     env:
       OS: ${{ matrix.os }}
       PYTHON: '3.10'
